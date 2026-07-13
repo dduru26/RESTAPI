@@ -28,7 +28,6 @@ public class JsonBinPlayerDataService : MonoBehaviour, IPlayerDataService
     public void FetchData()
     {
         // Guard against a second request being fired while one is already running
-        // (e.g. the user mashing the Refresh button).
         if (IsLoading)
         {
             Debug.LogWarning("[JsonBinPlayerDataService] Fetch ignored - already loading.");
